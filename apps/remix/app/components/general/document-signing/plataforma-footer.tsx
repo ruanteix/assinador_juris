@@ -3,8 +3,7 @@
  * ao Documenso e link para o código-fonte desta versão modificada.
  * Ver MODIFICACOES.md na raiz do fork.
  */
-// Atualizar para a URL pública do fork antes de publicar (Task 7, passo 4).
-export const PLATAFORMA_FORK_SOURCE_URL = 'https://github.com/PLACEHOLDER/documenso-plataforma';
+export const PLATAFORMA_FORK_SOURCE_URL = 'https://github.com/ruanteix/assinador_juris';
 
 export const PlataformaFooter = () => {
   return (
