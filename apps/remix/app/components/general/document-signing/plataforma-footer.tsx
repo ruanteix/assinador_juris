@@ -8,7 +8,7 @@ export const PLATAFORMA_FORK_SOURCE_URL = 'https://github.com/PLACEHOLDER/docume
 
 export const PlataformaFooter = () => {
   return (
-    <footer className="mt-8 border-t px-4 py-3 text-center text-muted-foreground text-xs">
+    <footer className="fixed inset-x-0 bottom-0 z-30 border-t bg-background/95 px-4 py-1 text-center text-muted-foreground text-[11px]">
       <p>
         Baseado no Documenso (AGPL-3.0).{' '}
         <a

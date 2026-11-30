@@ -609,6 +609,7 @@ const SigningPageV2 = ({ data }: { data: Awaited<ReturnType<typeof handleV2Loade
           token={recipient.token}
         >
           <DocumentSigningPageViewV2 />
+          <PlataformaFooter />
         </EnvelopeRenderProvider>
       </DocumentSigningAuthProvider>
     </EnvelopeSigningProvider>
