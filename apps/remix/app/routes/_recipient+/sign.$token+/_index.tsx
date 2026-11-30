@@ -44,6 +44,7 @@ import { CscRecipientSigningInProgressPage } from '~/components/general/document
 import { DocumentSigningAuthPageView } from '~/components/general/document-signing/document-signing-auth-page';
 import { DocumentSigningAuthProvider } from '~/components/general/document-signing/document-signing-auth-provider';
 import { DocumentSigningPageViewV1 } from '~/components/general/document-signing/document-signing-page-view-v1';
+import { PlataformaFooter } from '~/components/general/document-signing/plataforma-footer';
 import { DocumentSigningPageViewV2 } from '~/components/general/document-signing/document-signing-page-view-v2';
 import { DocumentSigningProvider } from '~/components/general/document-signing/document-signing-provider';
 import { DocumentSigningSenderDisabledPage } from '~/components/general/document-signing/document-signing-sender-disabled-page';
@@ -515,6 +516,7 @@ const SigningPageV1 = ({ data }: { data: Awaited<ReturnType<typeof handleV1Loade
             includeSenderDetails={includeSenderDetails}
             branding={branding}
           />
+          <PlataformaFooter />
         </div>
       </DocumentSigningAuthProvider>
     </DocumentSigningProvider>
