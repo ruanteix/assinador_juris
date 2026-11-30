@@ -110,6 +110,8 @@ ENV NEXT_PRIVATE_TELEMETRY_HOST="$NEXT_PRIVATE_TELEMETRY_HOST"
 # Don't run production as root
 RUN addgroup --system --gid 1001 nodejs
 RUN adduser --system --uid 1001 nodejs
+# Garante que /app pertença ao usuário que roda npm ci (o chown do COPY não cobre o diretório).
+RUN mkdir -p /app && chown nodejs:nodejs /app
 
 USER nodejs
 
